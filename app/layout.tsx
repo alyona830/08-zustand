@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { Roboto } from 'next/font/google';
 import Header from '@/components/Header/Header';
 import Footer from '@/components/Footer/Footer';
-import TanstackProvider from '@/components/TanstackProvider/TanstackProvider';
+import TanStackProvider from '@/components/TanStackProvider/TanStackProvider';
 import './globals.css';
 
 const roboto = Roboto({
@@ -43,12 +43,12 @@ export default function RootLayout({ children, modal }: RootLayoutProps) {
   return (
     <html lang="en">
       <body className={roboto.variable}>
-        <TanstackProvider>
+        <TanStackProvider>
           <Header />
           {children}
           {modal}
           <Footer />
-        </TanstackProvider>
+        </TanStackProvider>
       </body>
     </html>
   );
