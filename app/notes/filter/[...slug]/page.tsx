@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { QueryClient, HydrationBoundary, dehydrate } from '@tanstack/react-query';
 import { fetchNotes } from '@/lib/api/fetchNotes';
-import NotesClient from '@/components/NotesClient/NotesClient';
+import NotesClient from './Notes.client';
 import { NOTE_TAGS, type NoteTag } from '@/types/note';
 
 interface NotesPageProps {
